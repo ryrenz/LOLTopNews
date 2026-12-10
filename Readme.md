@@ -65,7 +65,7 @@ cd frontend
 VITE_API_URL=http://localhost:8000 npm run dev
 ```
 
-### 人话功能介绍
+### 功能介绍
 
 这个项目会把《英雄联盟》版本更新说明整理成更适合上单玩家看的版本。
 
